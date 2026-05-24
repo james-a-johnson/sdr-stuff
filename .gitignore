@@ -1,0 +1,5 @@
+usrp/build
+usrp/.cache
+usrp/compile_commands.json
+voice/target
+voice/Cargo.lock

@@ -1,0 +1,19 @@
+[package]
+name = "voice"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+debug = "line-tables-only"
+
+[features]
+default = []
+debug_rx = []
+
+[dependencies]
+hound = "3.5.1"
+num-complex = "0.4"
+rtl-sdr-rs = "0.3.1"
+rustfft = "6.4"
